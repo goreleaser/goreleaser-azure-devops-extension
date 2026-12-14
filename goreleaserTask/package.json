@@ -1,9 +1,9 @@
 {
     "dependencies": {
-        "@types/node": "24.12.0",
-        "axios": "1.13.6",
-        "azure-pipelines-task-lib": "5.2.8",
-        "azure-pipelines-tool-lib": "2.0.12",
-        "semver": "7.7.4"
+        "@types/node": "26.6.12",
+        "axios": "1.22.0",
+        "azure-pipelines-task-lib": "5.283.3",
+        "azure-pipelines-tool-lib": "2.283.0",
+        "semver": "7.8.6"
     }
 }
